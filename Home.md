@@ -14,12 +14,12 @@
 </div>
 
 <div>
-<img src="https://github.com/hamsterguard/test/blob/master/image/Rasp-1.jpg" title="Raspberry Pi 3">
-<img src="https://github.com/hamsterguard/test/blob/master/image/Servo-1.jpg" title="Servo Motor Tower Pro MG995">
-<img src="https://github.com/hamsterguard/test/blob/master/image/Batt-1.jpg" title="AA Battery 4pcs + Battery Holder">
+<img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/Rasp-1.jpg" title="Raspberry Pi 3">
+<img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/Servo-1.jpg" title="Servo Motor Tower Pro MG995">
+<img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/Batt-1.jpg" title="AA Battery 4pcs + Battery Holder">
 
-<img src="https://github.com/hamsterguard/test/blob/master/image/Rfid-1.jpg" title="MFRC-522 RFID Reader">
-<img src="https://github.com/hamsterguard/test/blob/master/image/Card-1.jpg" title="RFID Proximity Card">
+<img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/Rfid-1.jpg" title="MFRC-522 RFID Reader">
+<img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/Card-1.jpg" title="RFID Proximity Card">
 <img src="https://github.com/hamsterguard/test/blob/master/image/Wire-1.jpg" title="Breadboard Jumper Wires">
 
 <img src="https://github.com/hamsterguard/test/blob/master/image/Led-1.jpg" title="LED 3-6V 3mm Blue">
