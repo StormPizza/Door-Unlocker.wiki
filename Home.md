@@ -48,7 +48,7 @@
 
 
 <div>
-  <img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/GPIO%203%20-%20v1.png" height="250" title=“GPIO Pins” alt=“Empty Set of GPIO”>
+  <img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/GPIO%203%20-%20v1.png" height="250" title=“GPIO Pins” alt=“Empty Set of GPIO”><br><br><br><br><br>
 </div>
 
 ### 2.   [LED](http://amzn.to/2p33SWt)
@@ -62,11 +62,11 @@
 
 <div>
   <img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/LED_plug-1.jpg" height="250" title=“RaspberryPi” alt=“Our red outdoor sweaters are on sale now!” class="inactiveLink">
-  <img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/LED_plug-2.jpg" height="250" ><br>
+  <img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/LED_plug-2.jpg" height="250" ><br><br>
 </div>
 
 <div>
-  <img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/GPIO%20Plugged%20-%20LED.png" height="250" title=“GPIO Pins” alt=“Empty Set of GPIO”>
+  <img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/GPIO%20Plugged%20-%20LED.png" height="250" title=“GPIO Pins” alt=“Empty Set of GPIO”><br><br><br><br><br>
 </div>
 
 ### 3. [RFID Reader] (http://amzn.to/2p33SWt)
@@ -95,23 +95,25 @@
 		$ sudo python Read.py
 
 <div>
-	<br>Connect the RFID Reader to the Raspberry Pi in the arrangement shown.<br>
+	<br>Connect the RFID Reader to the Raspberry Pi in the arrangement shown.<br><br>
 </div>
 
 <div>
-  <img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/GPIO%20Plugged%20-%20RFID.png" height="250" title=“GPIO Pins” alt=“Empty Set of GPIO”>
+  <img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/GPIO%20Plugged%20-%20RFID.png" height="250" title=“GPIO Pins” alt=“Empty Set of GPIO”><br><br><br><br><br>
 </div>
 
 ### 4. [Servo Motor](http://amzn.to/2p33SWt)
 
 <div>
   <img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/Servo-1.jpg" height="250" title=“Servo” alt=“I first suspected that they were Robots posing as Mexican Police officers when I noticed that their badges had the motto 'To Servo and Protecto'.” class="inactiveLink">
+  <img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/Servo_plug-1.jpg" height="250">
+
 </div>
 	<br>The two servo motors are here to move the Unlocker arm and the lock gripper. See this tutorial as an example of how to use your servo motor. For this example build, we will be using the pigpiod library to manage the two servo motors. See installation instructions for pigpiod(http://abyz.co.uk/rpi/pigpio/download.html).<br><br>
 	Connect the motors with the additional battery pack to the Raspberry Pi. The battery pack is to provide power to the servo motor so that the servo motors don't impose too large a drain on the Pi. <br><br>
 	For flexibility of testing and ease of labelling, I added extra wires to extend the reach of the servo, but this is optional. If you do choose to buy additional cables, you can link up all of the Ground GPIO pins to provide a central point to access.<br><br>
 <div>
-  <img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/GPIO%20Plugged%20-%20Servo.png" height="250" title=“GPIO Pins” alt=“Empty Set of GPIO”>
+  <img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/GPIO%20Plugged%20-%20Servo.png" height="250" title=“GPIO Pins” alt=“Empty Set of GPIO”><br><br><br><br><br>
 </div>
 
 ### 5.  Stand and Gripper
@@ -128,6 +130,7 @@ The Offsetter are pieces of wood that raise the servo motor and Hinge off away f
 	The top servo motor pivots the arm over a regular 2" door hinge. The bolts, screws, and other fasteners were bought from a dollar-store. They are not expected to carry much weight unless you place additions to the arm. Zipties were also used to fasten the servo motors to the wooden pieces.<br><br>
 	The twisting Gripper was fashioned from about 3 thin layers of foam board, held in place with a cardboard and secured to the servo arm with screws. The idea is to stack enough layers of foam board so as to cover as much of the deadbolt lock handle when it makes contact to open or close the lock.<br>
 </div>
+<br><br><br><br><br>
 
 ### 6.  Python Files
 
