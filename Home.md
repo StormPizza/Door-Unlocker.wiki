@@ -101,7 +101,7 @@ This is the main component of the project, and the first item to setup in this b
 <div>
   <img src="https://github.com/hamsterguard/test/blob/master/image/Servo-1.jpg" height="250" title=“Servo” alt=“I first suspected that they were Robots posing as Mexican Police officers when I noticed that their badges had the motto 'To Servo and Protecto'.” class="inactiveLink">
 </div>
-	The two servo motors are here to move the Unlocker arm and the lock gripper. See this tutorial as an example of how to use your servo motor. For this example build, we will be using pigpiod to manage the two servo motors. See install instructions pigpiod (http://abyz.co.uk/rpi/pigpio/download.html).
+	The two servo motors are here to move the Unlocker arm and the lock gripper. See this tutorial as an example of how to use your servo motor. For this example build, we will be using pigpiod to manage the two servo motors. See install instructions [pigpiod](http://abyz.co.uk/rpi/pigpio/download.html).
 	Connect the motors with the additional battery pack to the Raspberry Pi. The battery pack is to provide power to the servo motor so that the servo motors don't impose too large a drain on the Pi. 
 	For flexibility of testing and ease of labelling, I added extra wires to extend the reach of the servo, but this is optional. IF you do choose to buy additional cables, you can link up all of the Ground GPIO pins to provide a central point to access.
 <div>
@@ -109,6 +109,7 @@ This is the main component of the project, and the first item to setup in this b
 </div>
 
 ### 5.  Stand and Gripper
+
 <div>
 	The structure of the stand is the most challenging to describe, because it is modelled specifically according to the shape of my office door.
 	It primarily comprises of 3 portions, the Backboard, the Offsetter, the Hinge, the Swivel arm, the Gripper. The Backboard is made of cardboard, 2 layers, behind it, command adhesives were applied to stick it to the door. 
