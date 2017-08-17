@@ -120,8 +120,18 @@ The Offsetter are pieces of wood that raise the servo motor and Hinge off away f
 
 ### 6.  Python Files
 <div>
-	Add the relevant Shell and Python Files to the home folder and run:
+	Add the relevant Shell and Python Files to the home folder:
 </div>
 
              Run_unlocker.sh
              Unlocker.py
+             MFRC522.py
+             New_Read.py
+             New_Write.py
+
+<div>
+        Run 'python New_Write.py' and tap a fob you wish to register. 
+        (NOTE: EXISTING DATA WILL BE OVERWRITTEN).
+	Connect all components to the Raspbery Pi
+        Run 'sh Run_unlocker.sh' from the terminal and begin
+</div>
