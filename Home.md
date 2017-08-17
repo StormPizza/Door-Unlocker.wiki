@@ -69,7 +69,7 @@
   <img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/GPIO%20Plugged%20-%20LED.png" height="250" title=“GPIO Pins” alt=“Empty Set of GPIO”><br><br><br><br><br>
 </div>
 
-### 3. [RFID Reader] (http://amzn.to/2p33SWt)
+### 3. [RFID Reader](http://amzn.to/2p33SWt)
 
 <div>
   <img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/Rfid-1.jpg" height="250" title=“RFID Reader” alt=“TIL that my delivered RFID was DOA and IMHO a POS FML #NBD.” class="inactiveLink">
