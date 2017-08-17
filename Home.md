@@ -73,6 +73,7 @@
 
 <div>
   <img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/Rfid-1.jpg" height="250" title=“RFID Reader” alt=“TIL that my delivered RFID was DOA and IMHO a POS FML #NBD.” class="inactiveLink">
+  <img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/Rfid_plug-1.jpg" height="250">
 </div>
 <div>
 		<br>The RFID Reader will be there to detect access cards or fobs and trigger the mechanism. See the instructions to use the RFID Reader. <br><br>
