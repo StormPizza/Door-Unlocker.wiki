@@ -20,14 +20,14 @@
 
 <img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/Rfid-1.jpg" title="MFRC-522 RFID Reader">
 <img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/Card-1.jpg" title="RFID Proximity Card">
-<img src="https://github.com/hamsterguard/test/blob/master/image/Wire-1.jpg" title="Breadboard Jumper Wires">
+<img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/Wire-1.jpg" title="Breadboard Jumper Wires">
 
-<img src="https://github.com/hamsterguard/test/blob/master/image/Led-1.jpg" title="LED 3-6V 3mm Blue">
-<img src="https://github.com/hamsterguard/test/blob/master/image/Resist-1.jpg" title="230 ohm Resistor">
-<img src="https://github.com/hamsterguard/test/blob/master/image/Power-1.jpg" title="Portable Power Charger (For Testing)">
+<img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/Led-1.jpg" title="LED 3-6V 3mm Blue">
+<img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/Resist-1.jpg" title="230 ohm Resistor">
+<img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/Power-1.jpg" title="Portable Power Charger (For Testing)">
 
-<img src="https://github.com/hamsterguard/test/blob/master/image/Sticky-1.jpg" title="Command Wall Strips">
-<img src="https://github.com/hamsterguard/test/blob/master/image/Material-1.jpg" title="Leftover Wood, Cardboard, and Foamboard">
+<img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/Sticky-1.jpg" title="Command Wall Strips">
+<img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/Material-1.jpg" title="Leftover Wood, Cardboard, and Foamboard">
 </div>
 
 
@@ -36,8 +36,8 @@
 ### 1.   [Raspberry Pi](http://amzn.to/2p33SWt)
 
 <div>
-  <img src="https://github.com/hamsterguard/test/blob/master/image/Rasp-1.jpg" height="250" title=“RaspberryPi” alt=“Our red outdoor sweaters are on sale now!” class="inactiveLink">
-  <img src="https://github.com/hamsterguard/test/blob/master/image/Mouse-1.jpg" height="250" ><br>
+  <img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/Rasp-1.jpg" height="250" title=“RaspberryPi” alt=“Our red outdoor sweaters are on sale now!” class="inactiveLink">
+  <img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/Mouse-1.jpg" height="250" ><br>
 </div>
 
 <br>This is the main component of the project, and the first item to setup in this build. A basic Raspberry Pi installation is required. You can follow this 
@@ -54,10 +54,15 @@
 ### 2.   [LED](http://amzn.to/2p33SWt)
 
 <div>
-  <img src="https://github.com/hamsterguard/test/blob/master/image/Led-1.jpg" height="250" title=“LED” alt=“Read the instructions carefully and you'll never wonder if you were LED astray.” class="inactiveLink">
+  <img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/Led-1.jpg" height="250" title=“LED” alt=“Read the instructions carefully and you'll never wonder if you were LED astray.” class="inactiveLink">
 </div>
 <div>
 	<br>The LED will be used here as an indicator to let you know when the RFID reader is active and ready to read. See this tutorial on testing the LED on the Raspberry Pi. Connect the LED and a 110ohm resistor, in shown the arrangement below. <br><br>
+</div>
+
+<div>
+  <img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/LED_plug-1.jpg" height="250" title=“RaspberryPi” alt=“Our red outdoor sweaters are on sale now!” class="inactiveLink">
+  <img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/LED_plug-2.jpg" height="250" ><br>
 </div>
 
 <div>
@@ -67,7 +72,7 @@
 ### 3. [RFID Reader] (http://amzn.to/2p33SWt)
 
 <div>
-  <img src="https://github.com/hamsterguard/test/blob/master/image/Rfid-1.jpg" height="250" title=“RFID Reader” alt=“TIL that my delivered RFID was DOA and IMHO a POS FML #NBD.” class="inactiveLink">
+  <img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/Rfid-1.jpg" height="250" title=“RFID Reader” alt=“TIL that my delivered RFID was DOA and IMHO a POS FML #NBD.” class="inactiveLink">
 </div>
 <div>
 		<br>The RFID Reader will be there to detect access cards or fobs and trigger the mechanism. See the instructions to use the RFID Reader. <br><br>
@@ -99,7 +104,7 @@
 ### 4. [Servo Motor](http://amzn.to/2p33SWt)
 
 <div>
-  <img src="https://github.com/hamsterguard/test/blob/master/image/Servo-1.jpg" height="250" title=“Servo” alt=“I first suspected that they were Robots posing as Mexican Police officers when I noticed that their badges had the motto 'To Servo and Protecto'.” class="inactiveLink">
+  <img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/Servo-1.jpg" height="250" title=“Servo” alt=“I first suspected that they were Robots posing as Mexican Police officers when I noticed that their badges had the motto 'To Servo and Protecto'.” class="inactiveLink">
 </div>
 	<br>The two servo motors are here to move the Unlocker arm and the lock gripper. See this tutorial as an example of how to use your servo motor. For this example build, we will be using the pigpiod library to manage the two servo motors. See installation instructions for pigpiod(http://abyz.co.uk/rpi/pigpio/download.html).<br><br>
 	Connect the motors with the additional battery pack to the Raspberry Pi. The battery pack is to provide power to the servo motor so that the servo motors don't impose too large a drain on the Pi. <br><br>
@@ -111,6 +116,11 @@
 ### 5.  Stand and Gripper
 
 <div>
+  <img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/Setup1.jpg" height="250" title=“RaspberryPi” alt=“Our red outdoor sweaters are on sale now!” class="inactiveLink">
+  <img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/Gripper1.jpg" height="250" ><br>
+</div>
+
+<div>
 	<br>Depending on your experience with building, the stand may be the most challenging to assemble as it would depend on the door you intend to attach it to. Mine has been modelled specifically according to the shape of my office door.<br><br>
 	It primarily comprises of 3 portions, the Backboard, the Offsetter, the Hinge, the Swivel arm, the Gripper. The Backboard is made of cardboard, 2 layers, behind it, command adhesives were applied to stick it to the door. <br><br>
 The Offsetter are pieces of wood that raise the servo motor and Hinge off away from the backboard to match the protruding depth of the deadbolt handle. My set was put assembled from leftover wood and cardboard with measurements that sport very amenable and high tolerances.<br><br>
@@ -119,6 +129,7 @@ The Offsetter are pieces of wood that raise the servo motor and Hinge off away f
 </div>
 
 ### 6.  Python Files
+
 <div>
 	<br>Add the relevant Shell and Python Files to the home folder:<br>
 </div>
